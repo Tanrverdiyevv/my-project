@@ -17,3 +17,7 @@ def divide(a, b):
     if b == 0:
         raise ValueError("Sıfıra bölmək olmaz")
     return a / b
+
+
+def power(a, b):
+    return a ** b
